@@ -21,10 +21,7 @@ export default function Home() {
           <li>Husband (to one, only one (Zoni))</li>
           <li>Father (to three (Owen, Zander, Lauralynn))</li>
           <li>
-            Front-End Web Lead (for{" "}
-            <Link href="https://truefirestudios.com">TrueFire Studios</Link> |{" "}
-            <Link href="https://artistworks.com">ArtistWorks</Link> |{" "}
-            <Link href="https://truefire.com">TrueFire</Link>)
+            Engineering Manager for <Link href="https://shopmonkey.io">Shopmonkey</Link>
           </li>
           <li>
             Occasional{" "}
