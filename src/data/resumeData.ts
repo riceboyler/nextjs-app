@@ -17,11 +17,11 @@ type UserDetails = {
 const userDetails: UserDetails = {
   fname: 'Jason',
   lname: 'Clark',
-  address: '8808 Portia Drive',
-  city: 'Reno',
-  state: 'NV',
-  zip: '89506',
-  phone: '435.383.2773',
+  address: '2019 Lynn Ave SW',
+  city: 'Roanoke',
+  state: 'VA',
+  zip: '24014',
+  phone: '540.615.4189',
   email: 'riceboyler@pm.me',
   facebook: 'riceboyler',
   twitter: 'riceboyler',
@@ -44,13 +44,33 @@ export type Experience = {
 
 const experience: Experience[] = [
   {
+    title: "Engineering Manager",
+    company: "Shopmonkey",
+    companyUrl: "https://shopmonkey.io",
+    location: "Morgan Hill, CA (Remote)",
+    start: "6/22/2026",
+    end: '',
+    description: "Responsible for managing 2 teams (Aston, Ducati) with a total of 7 engineers across the full web stack and mobile as well (React Native). Make frequent contributions to codebases largely using Claude Code as a coding assistant.",
+    technologiesUsed: [
+      'React 19',
+      'NextJS 15',
+      'Tailwind 4',
+      'Redux/RTK',
+      'Claude Code',
+      'fastify',
+      'Kysely',
+      'Prisma'
+    ]
+  },
+  {
     title: "Lead Frontend Engineer",
     company: "TrueFire Studios",
     companyUrl: "https://truefirestudios.com",
     location: "St. Petersburg, FL (Remote)",
     start: "12/1/2025",
-    end: '',
+    end: '8/1/2026',
     description: "Function as a manager of 2 frontend focused web engineers as well as the lead frontend engineer and the release engineer across 2 brands (currently) releasing twice a week (looking to move to CI/CD ASAP). My first professional exposure to Vue/Nuxt along with my first large project working with Tailwind. Responsible for initiating a monorepo for our frontend applications for ArtistWorks to decrease code copying and enhance reuse. Responsible for introducing Builder.io as a CMS option and implementing across both TrueFire and ArtistWorks.",
+    reasonForLeaving: 'Outstanding opportunity with Shopmonkey',
     technologiesUsed: [
       'Vue 3',
       'Nuxt 4',
